@@ -30,3 +30,4 @@ WORKDIR /app
 COPY --from=publish /webapp .
 COPY --from=node /src/wwwroot ./wwwroot
 ENTRYPOINT ["dotnet", "SmartHotel360.Website.dll"]
+USER 10001
